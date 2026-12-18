@@ -12,8 +12,8 @@ redirect_from:
 Education
 ======
 * Ph.D. in Computer Science (2024–Present), Hong Kong University of Science and Technology (HKUST)
-  * HKUST NLP Group
-  * Supervisor: Professor Junxian He
+  * HKUST NLP Group, led by Professor Junxian He
+  * Supervisor: Professor Junxian He; he previously advised Junteng Liu during undergraduate studies at SJTU
 * B.Eng. (2020–2024), Shanghai Jiao Tong University (SJTU)
   * Graduated in June 2024
 
